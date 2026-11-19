@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-background: oklch(0.972 0.009 92);
+  --color-foreground: oklch(0.23 0.025 222);
+  --color-card: oklch(1 0 0);
+  --color-card-foreground: oklch(0.23 0.025 222);
+  --color-primary: oklch(0.38 0.075 173);
+  --color-primary-foreground: oklch(0.99 0.003 90);
+  --color-muted: oklch(0.949 0.008 91);
+  --color-muted-foreground: oklch(0.53 0.022 220);
+  --color-accent: oklch(0.93 0.035 166);
+  --color-accent-foreground: oklch(0.3 0.06 174);
+  --color-border: oklch(0.89 0.012 90);
+  --color-input: oklch(0.89 0.012 90);
+  --color-sidebar: oklch(0.988 0.004 92);
+  --color-sidebar-foreground: oklch(0.23 0.025 222);
+  --color-avatar-rose: oklch(0.92 0.055 20);
+  --color-avatar-rose-foreground: oklch(0.42 0.11 20);
+  --color-avatar-sky: oklch(0.91 0.045 226);
+  --color-avatar-sky-foreground: oklch(0.38 0.1 226);
+  --color-avatar-lilac: oklch(0.92 0.045 300);
+  --color-avatar-lilac-foreground: oklch(0.42 0.1 300);
+  --color-avatar-gold: oklch(0.93 0.07 85);
+  --color-avatar-gold-foreground: oklch(0.42 0.11 65);
+  --color-avatar-mint: oklch(0.91 0.06 160);
+  --color-avatar-mint-foreground: oklch(0.36 0.09 165);
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
