@@ -1,0 +1,64 @@
+{
+  "brand": "letterform",
+  "sidebar": {
+    "compose": "Compose",
+    "composeShortcut": "⌘ K",
+    "inbox": "Inbox",
+    "starred": "Starred",
+    "snoozed": "Snoozed",
+    "sent": "Sent",
+    "drafts": "Drafts",
+    "allMail": "All mail",
+    "spam": "Spam",
+    "trash": "Trash",
+    "yourLabels": "Your labels",
+    "personal": "Personal",
+    "work": "Work",
+    "travel": "Travel",
+    "family": "Family",
+    "userRole": "Personal",
+    "userName": "Alex Morgan",
+    "closeNav": "Close navigation"
+  },
+  "topbar": {
+    "searchPlaceholder": "Search your mail",
+    "compose": "Compose",
+    "openNav": "Open navigation",
+    "language": "Language",
+    "en": "English",
+    "bn": "বাংলা"
+  },
+  "subheader": {
+    "title": "Inbox",
+    "messages": "messages",
+    "tagline": "A little room for what matters.",
+    "pagination": "1–{count} of 2,481",
+    "newer": "Newer messages",
+    "older": "Older messages"
+  },
+  "detail": {
+    "backToInbox": "Inbox",
+    "backAria": "Back to inbox",
+    "archive": "Archive message",
+    "starred": "Starred",
+    "star": "Star",
+    "unstar": "Unstar message",
+    "moreActions": "More actions",
+    "closeDialog": "Close dialog",
+    "reply": "Reply",
+    "forward": "Forward",
+    "toMe": "to me",
+    "attachment": "Attachment",
+    "notFound": "This email with {id} id was not found!"
+  },
+  "footer": {
+    "storage": "Storage · 2.4 GB of 15 GB used",
+    "lastSynced": "Last synced just now"
+  },
+  "notFound": {
+    "title": "404 - Page Not Found",
+    "description": "The page you are looking for does not exist or has been moved.",
+    "backHome": "Back to Inbox"
+  }
+}
+
