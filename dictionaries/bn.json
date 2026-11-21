@@ -1,0 +1,64 @@
+{
+  "brand": "letterform",
+  "sidebar": {
+    "compose": "কম্পোজ",
+    "composeShortcut": "⌘ K",
+    "inbox": "ইনবক্স",
+    "starred": "স্টার চিহ্নিত",
+    "snoozed": "স্নুজ করা",
+    "sent": "পাঠানো",
+    "drafts": "ড্রাফট",
+    "allMail": "সকল মেইল",
+    "spam": "স্প্যাম",
+    "trash": "ট্র্যাশ",
+    "yourLabels": "আপনার লেবেল",
+    "personal": "ব্যক্তিগত",
+    "work": "কাজ",
+    "travel": "ভ্রমণ",
+    "family": "পরিবার",
+    "userRole": "ব্যক্তিগত",
+    "userName": "অ্যালেক্স মরগান",
+    "closeNav": "নেভিগেশন বন্ধ করুন"
+  },
+  "topbar": {
+    "searchPlaceholder": "আপনার মেইল খুঁজুন",
+    "compose": "কম্পোজ",
+    "openNav": "নেভিগেশন খুলুন",
+    "language": "ভাষা",
+    "en": "English",
+    "bn": "বাংলা"
+  },
+  "subheader": {
+    "title": "ইনবক্স",
+    "messages": "টি মেসেজ",
+    "tagline": "প্রয়োজনীয় বিষয়ের জন্য একটু জায়গা।",
+    "pagination": "১–{count} / ২,৪৮১",
+    "newer": "নতুন মেসেজ",
+    "older": "পুরোনো মেসেজ"
+  },
+  "detail": {
+    "backToInbox": "ইনবক্স",
+    "backAria": "ইনবক্সে ফিরে যান",
+    "archive": "আর্কাইভ করুন",
+    "starred": "স্টার চিহ্নিত",
+    "star": "স্টার",
+    "unstar": "স্টার বাতিল করুন",
+    "moreActions": "আরও অ্যাকশন",
+    "closeDialog": "ডায়ালগ বন্ধ করুন",
+    "reply": "রিপ্লাই",
+    "forward": "ফরোয়ার্ড",
+    "toMe": "আমাকে",
+    "attachment": "সংযুক্তি",
+    "notFound": "This email with {id} id was not found!"
+  },
+  "footer": {
+    "storage": "স্টোরেজ · ১৫ জিবি এর মধ্যে ২.৪ জিবি ব্যবহৃত",
+    "lastSynced": "এইমাত্র সিঙ্ক হয়েছে"
+  },
+  "notFound": {
+    "title": "৪০৪ - পৃষ্ঠা পাওয়া যায়নি",
+    "description": "আপনি যে পৃষ্ঠাটি খুঁজছেন তা বিদ্যমান নেই বা সরিয়ে নেওয়া হয়েছে।",
+    "backHome": "ইনবক্সে ফিরে যান"
+  }
+}
+
