@@ -4,7 +4,7 @@ export default function Sidebar({ lang, dict }) {
   const sidebar = dict.sidebar;
 
   return (
-    <aside className="fixed inset-y-0 left-0 z-30 flex w-[264px] shrink-0 -translate-x-full flex-col border-r border-border bg-sidebar px-5 transition-transform duration-200 lg:sticky lg:top-0 lg:h-screen lg:self-start lg:translate-x-0 lg:overflow-y-auto mt-2">
+    <aside className="fixed inset-y-0 left-0 z-30 flex w-[264px] shrink-0 -translate-x-full flex-col border-r border-border bg-sidebar px-5 transition-transform duration-200 lg:sticky lg:top-0 lg:h-screen lg:self-start lg:translate-x-0 lg:overflow-y-auto mt-4">
       {/* Logo & Mobile Close */}
       <div className="flex h-[76px] items-center justify-between border-b border-border">
         <Link href={`/${lang}`} className="flex items-center gap-2.5" aria-label="Letterform home">
