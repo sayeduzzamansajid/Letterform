@@ -2,6 +2,10 @@
 
 A modern email client built with Next.js App Router (Module 7 & 8 compliant), featuring Route Handlers, Dynamic Imports, Parallel & Intercepting Routes, Multi-language (i18n), and custom Not Found error handling.
 
+**Live app:** [https://letterformm.vercel.app/en](https://letterformm.vercel.app/en)
+
+![Letterform UI](./public/UI.png)
+
 ## Features & Implementation Overview
 
 ### 1. Backend Route Handlers (`/api/emails`)
